@@ -92,6 +92,11 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
 
+      # Never execute a tree the scanner rejects (Dec 2026: injected branches
+      # ran `node init` here because this job did not wait for Integrity).
+      - name: Scan for injected code
+        run: node scripts/check-integrity.mjs
+
       - name: Install
         run: npm ci --no-audit --no-fund
 
