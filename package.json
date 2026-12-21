@@ -30,7 +30,7 @@
     "social:assets": "node scripts/build-social-assets.mjs"
   },
   "dependencies": {
-    "framer-motion": "^14.7.1",
+    "framer-motion": "^15.0.3",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
